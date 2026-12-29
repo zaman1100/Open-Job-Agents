@@ -1,7 +1,7 @@
 # Professional Profile
-Name: Haidar Zaman
-City: Skardu, Pakistan
-Looking for: Remote WordPress Developer, Web Developer, or Frontend Developer roles
+- Name: Haidar Zaman
+- City: Skardu, Pakistan
+- Looking for: Remote WordPress Developer, Web Developer, or Frontend Developer roles
 
 ## Experience
 4.5 years of professional web development experience.
