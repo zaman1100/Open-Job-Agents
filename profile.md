@@ -1,11 +1,10 @@
-# My profile (sample: replace with your own)
+# My Profile
 
-This repo is public, so do not put your phone number, email or home address here.
-
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
-- Languages: Urdu, English
+- Name: Haidar Zaman
+- City: Skardu, Pakistan
+- Looking for: Remote WordPress Developer, Web Developer, or Frontend Developer roles
+- Experience: 4.5 years of professional web development
+- Skills: WordPress, WooCommerce, PHP, JavaScript, HTML, CSS, Bootstrap, Tailwind CSS, Webflow, Elementor, ACF, API integration, SEO, Git
+- Tools: Elementor Pro, WPBakery, Divi, Avada, GSAP, Framer Motion
+- Projects: Custom WordPress themes, business websites, e-commerce stores, responsive websites, and API integrations
+- Languages: English, Urdu
